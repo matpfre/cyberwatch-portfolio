@@ -17,7 +17,7 @@ clone step.
 sudo apt update
 sudo apt install git python3 python3-tk
 
-git clone https://github.com/matpfre/cyberwatch.git
+git clone https://github.com/matpfre/cyberwatch-portfolio.git cyberwatch
 cd cyberwatch
 python3 --version
 python3 -m tkinter
@@ -34,7 +34,7 @@ with Tcl/Tk support and [Git for Windows](https://git-scm.com/install/windows).
 Open a new **PowerShell** window afterward.
 
 ```powershell
-git clone https://github.com/matpfre/cyberwatch.git
+git clone https://github.com/matpfre/cyberwatch-portfolio.git cyberwatch
 Set-Location .\cyberwatch
 py -3 --version
 py -3 -m tkinter
