@@ -1,0 +1,5 @@
+{"start_utc":"2026-01-01T10:03:00Z","method":"GET","route":"/analytics","requests":105,"errors_5xx":1,"p95_ms":110}
+{"start_utc":"2026-01-01T10:04:00Z","method":"GET","route":"/analytics","requests":230,"errors_5xx":2,"p95_ms":125}
+{"start_utc":"2026-01-01T10:05:00Z","method":"GET","route":"/analytics","requests":240,"errors_5xx":24,"p95_ms":760}
+{"start_utc":"2026-01-01T10:06:00Z","method":"GET","route":"/analytics","requests":95,"errors_5xx":9,"p95_ms":520}
+{"start_utc":"2026-01-01T10:05:00Z","method":"GET","route":"/sales","requests":43,"errors_5xx":0,"p95_ms":90}

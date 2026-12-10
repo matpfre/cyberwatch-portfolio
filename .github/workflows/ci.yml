@@ -1,0 +1,47 @@
+name: Test CyberWatch
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.12', '3.13']
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m cyberwatch doctor --json
+      - run: python -m unittest discover -s tests -v
+      - name: Build and install the release wheel
+        run: |
+          python -m pip wheel . --no-deps --wheel-dir "${{ runner.temp }}/cyberwatch-wheel"
+          python -m pip install --no-index --find-links "${{ runner.temp }}/cyberwatch-wheel" cyberwatch-lab
+      - name: Read the installed demo outside the checkout
+        working-directory: ${{ runner.temp }}
+        run: >-
+          python -I -c "from cyberwatch.http_panel import read_demo;
+          rows = read_demo();
+          assert len(rows) == 5 and sum(r['status'] == 'alerta_sobrecarga' for r in rows) == 1"
+      - name: Prepare virtual display for the Tk panel
+        if: runner.os == 'Linux'
+        run: |
+          if ! command -v xvfb-run || ! command -v xauth; then
+            sudo apt-get update
+            sudo apt-get install -y xvfb xauth
+          fi
+      - name: Test the panel through real Tk widgets
+        if: runner.os == 'Linux'
+        env:
+          CYBERWATCH_GUI_TEST: '1'
+        run: xvfb-run -a python -m unittest discover -s tests -p test_panel.py -v

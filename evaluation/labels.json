@@ -1,0 +1,10 @@
+{
+  "eval-a-ok": true,
+  "eval-b-ok": false,
+  "eval-c-ok": true,
+  "eval-d-ok": false,
+  "eval-e-ok": true,
+  "eval-f-ok": false,
+  "eval-g-ok": true,
+  "eval-h-ok": false
+}

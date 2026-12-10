@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+.workspace/
+.coverage
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Relatórios locais de triagem
+cyberwatch-http-*.md

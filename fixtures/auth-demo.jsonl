@@ -1,0 +1,10 @@
+{"event_id":"evt-001","timestamp":"2026-01-01T10:00:00Z","principal":"demo-a","source":"demo-desk","outcome":"failure"}
+{"event_id":"evt-002","timestamp":"2026-01-01T10:01:00Z","principal":"demo-a","source":"demo-desk","outcome":"failure"}
+{"event_id":"evt-003","timestamp":"2026-01-01T10:03:00Z","principal":"demo-a","source":"demo-desk","outcome":"failure"}
+{"event_id":"evt-004","timestamp":"2026-01-01T10:04:00Z","principal":"demo-a","source":"demo-desk","outcome":"success"}
+{"event_id":"evt-005","timestamp":"2026-01-01T10:05:00Z","principal":"demo-b","source":"demo-desk","outcome":"success"}
+{"event_id":"evt-006","timestamp":"2026-01-01T10:06:00Z","principal":"demo-c","source":"demo-lab","outcome":"failure"}
+{"event_id":"evt-007","timestamp":"2026-01-01T10:13:00Z","principal":"demo-c","source":"demo-lab","outcome":"failure"}
+{"event_id":"evt-008","timestamp":"2026-01-01T10:14:00Z","principal":"demo-c","source":"demo-desk","outcome":"failure"}
+{"event_id":"evt-009","timestamp":"2026-01-01T10:15:00Z","principal":"demo-c","source":"demo-lab","outcome":"success"}
+{"event_id":"evt-010","timestamp":"2026-01-01T10:17:00Z","principal":"demo-a","source":"demo-desk","outcome":"success"}
